@@ -1,0 +1,36 @@
+[project]
+name = "kimignore-backend"
+version = "0.1.0"
+description = "KimIgnore Local-First AI Knowledge Base Backend"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "python-multipart>=0.0.20",
+    "pydantic>=2.10.0",
+    "pyyaml>=6.0.2",
+    "python-ulid>=3.0.0",
+    "pillow>=11.0.0",
+    "numpy>=2.0.0",
+    "rapidocr-onnxruntime>=1.4.0",
+    "opencv-python-headless>=4.10.0",
+    "fastembed>=0.5.0",
+    "httpx>=0.28.0",
+    "watchdog>=6.0.0",
+]
+
+[project.optional-dependencies]
+desktop = [
+    "pywebview>=5.4",
+    "pystray>=0.19.5",
+]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF9F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="14dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="KimIgnore 极速投喂"
+                android:textColor="#1E2022"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnSyncQueue"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:backgroundTint="#FEF3C7"
+                android:text="同步队列 (0)"
+                android:textColor="#92400E"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etRawText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="粘贴或分享电子书摘录、灵感…"
+            android:minLines="5"
+            android:padding="12dp"
+            android:textColor="#1E2022"
+            android:textSize="15sp" />
+
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="10dp"
+            android:background="#F5F5F4"
+            android:contentDescription="截图预览"
+            android:scaleType="fitCenter"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/etUserNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#FFFBEB"
+            android:hint="顺手加一句批注（可选）"
+            android:padding="11dp"
+            android:textColor="#78350F"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etBook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#FFFFFF"
+            android:hint="当前在读书名（自动记忆）"
+            android:padding="11dp"
+            android:textColor="#3730A3"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPickImage"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="#E7E5E4"
+                android:text="选截图"
+                android:textColor="#1E2022" />
+
+            <Button
+                android:id="@+id/btnSend"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1.5"
+                android:backgroundTint="#1E2022"
+                android:text="秒投入库"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#047857"
+            android:textSize="13sp" />
+
+        <!-- PC 端局域网直连配置 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="电脑端局域网连接配置（支持 Tailscale / 家庭 Wi-Fi）"
+            android:textColor="#78716C"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etServerUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#FFFFFF"
+            android:hint="http://192.168.1.100:8765"
+            android:inputType="textUri"
+            android:padding="10dp"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etToken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#FFFFFF"
+            android:hint="PC 设置页中的 X-Kim-Token"
+            android:padding="10dp"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

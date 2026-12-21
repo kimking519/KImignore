@@ -1,0 +1,17 @@
+{
+  "name": "KimIgnore 随手投喂",
+  "short_name": "KimIgnore",
+  "start_url": "/?mode=mobile",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#1E2022",
+  "description": "个人本地 AI 知识库手机极速投喂端",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
