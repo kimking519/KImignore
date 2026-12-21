@@ -72,10 +72,12 @@
 - [x] **Milestone 4 已完成**：局域网手机扫码离线 PWA 快投页 + 原生 Kotlin Android 工程。
 - [x] **Milestone 5 已完成**：落地独立「📝 笔记」工作台（无限层级页面树 + Emoji 图标 + 置顶收藏 + Tiptap 8 类块编辑器与 `/` 斜杠菜单 + 粘贴图片存本地 WebP + 右侧知识伴写弹药抽屉 + 百度网盘双模式双向同步 + 软删除垃圾桶联动），全量回归 13/13 通过。
 - [x] **Milestone 6 已完成**：一次性实现 **Notion 导出 ZIP 批量导入 + Notion Official API 增量同步双通道**（`notion_import.py`、`NotionSyncModal.tsx`），全量回归 14/14 通过。
+- [x] **GitHub 仓库托管已建立**：已初始化 Git 并推送至 `https://github.com/kimking519/KImignore.git`（`main` 分支）；隐私边界：`vault/`（含 `config.yaml` 真实 API Key、`kimignore.db`、卡片/笔记/截图/模型缓存）以及 `.venv/`、`node_modules/`、`frontend/dist/`、`*.tsbuildinfo`、`KimIgnore.exe`、Android 构建产物全部纳入 `.gitignore` 彻底排除；新增公开 `README.md`（无本机隐私路径与密钥）。
 
 ---
 
 ## 6. 关键演进日志 (Evolution Log)
+- **2026-12-22**：**代码仓库托管至 GitHub** — 完善 `.gitignore` 隐私边界（`vault/`、密钥、数据库、构建缓存、Android 产物等全排除）并新增 `README.md`，初始化 `main` 分支并推送至 `https://github.com/kimking519/KImignore.git`；提交前全量扫描确认无真实 API Key/Token 进入仓库（仅 `vault/config.yaml` 本地留存）。
 - **2026-12-21**：**Milestone 6 落地验收通过（`ADR-010`）** — 完成 Notion 导出 ZIP 批量搬家（自动剥离 32 位 hex ID、重建无限层级树、按 SHA256 内容哈希去重本地化内嵌图片、幂等防重复）与 Notion Official API 增量同步（块级转 Markdown、S3 过期图片永久抢救、按 `last_edited_time` 增量跳过），前端 0 错误构建（2.59s），全量功能与缺陷回归测试 **14/14 全通过**（2.96s）。
 - **2026-12-21**：**全站 UI/UX 酷炫焕新（`ui-ux-pro-max-skill`，`ADR-009`）** — 建立 `docs/DESIGN_SYSTEM.md` 设计系统，全站升级为黑曜石极光玻璃拟态（Obsidian Aurora Glass）+ 一键切换护眼浅色模式、Raycast 风格发光快投栏、矢量图标徽章与悬停微光卡片；前端零错误构建，全量回归 13/13 通过。
 - **2026-12-21**：**Milestone 5 落地验收通过（`ADR-008`）** — 完成轻量类 Notion 树状笔记全栈功能（`vault/notes/note_<ULID>.md` 扁平存储防同步冲突、`POST /api/v1/notes/assets` 粘贴图片本地落盘、`Tiptap + tiptap-markdown` 8 类块所见即所得编辑器、右侧伴写弹药联动、百度网盘 Open API 与目录双向同步扩展、垃圾桶软删除联动），前端打包 0 错误（2.41s），全量功能与缺陷回归测试 **13/13 全通过**（2.64s）。
